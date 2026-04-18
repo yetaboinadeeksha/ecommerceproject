@@ -1,33 +1,37 @@
-HELP.md
+Readme.md
+# Application properties (contains passwords & secrets)
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# Maven build output
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
+# IDE files - IntelliJ IDEA
+.idea/
 *.iml
+*.iws
 *.ipr
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# IDE files - Eclipse
+.classpath
+.project
+.settings/
 
-### VS Code ###
+# IDE files - VS Code
 .vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploaded images (don't commit user-uploaded files)
+src/main/resources/static/img/category_img/*
+src/main/resources/static/img/product_img/*
+
+# Keep the folders but not the files inside
+!src/main/resources/static/img/category_img/.gitkeep
+!src/main/resources/static/img/product_img/.gitkeep
